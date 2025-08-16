@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "url": "https://i.pinimg.com/736x/17/fa/9c/17fa9cac4272d32b56270cf2f3bc9c70.jpg",
+      "nombre": "Hello Kitty",
+      "descripcion": "La icónica Kitty White, con su característico lazo rojo, la mascota más conocida de Sanrio.",
+      "id": "b1d5"
+    },
+    {
+      "url": "https://i.pinimg.com/1200x/c8/cb/35/c8cb3536fa0deec7b7b2d4e0780df5d4.jpg",
+      "nombre": "Badtz-Maru",
+      "descripcion": "Un pingüino travieso y algo malhumorado, amigo de Hello Kitty, nacido en Hawái :contentReference[oaicite:2]{index=2}.",
+      "id": "b267"
+    },
+    {
+      "url": "https://i.pinimg.com/1200x/d1/2f/dc/d12fdc235cf8cc65639b077a454a0313.jpg",
+      "nombre": "Kuromi",
+      "descripcion": "Una coneja con estilo punk/emo, rival de My Melody y muy popular entre los fans :contentReference[oaicite:3]{index=3}.",
+      "id": "8580"
+    },
+    {
+      "id": "10c7",
+      "nombre": "Pochaccoo <3",
+      "descripcion": "un perrito muy tierno de color blanco y orejas negras :3",
+      "url": "https://i.pinimg.com/736x/4f/de/65/4fde65d0504bd36c0d243f49ffc613a2.jpg"
+    }
+  ]
+}

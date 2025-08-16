@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Personajes Sanrio</title>
+    <link rel="stylesheet" href="/public/styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Sans+MS&display=swap" rel="stylesheet">
+</head>
+<body>
+    <form class="container">
+        <h1> Personajes Sanrio </h1>
+        <div class="form-group">
+            <label> URL de la imagen</label>
+            <input type="text" name="url" id="img-url" placeholder="Ingresa la URL de la imagen...">
+        </div>
+        
+        <div class="form-group">
+            <label> Nombre del personaje</label>
+            <input type="text" name="nombre" id="img-title" placeholder="Ingresa el nombre del personaje...">
+        </div>
+        
+        <div class="form-group">
+            <label> Descripción del personaje</label>
+            <input type="text" name="descripcion" id="img-desc" placeholder="Describe al personaje...">
+        </div>
+
+        <div class="btn-group">
+            <button id="btn-create"> Crear Personaje</button>
+            <button id="btn-see"> Ver Galería</button>
+        </div>
+    </form>
+
+    <div class="container-img" style="display: none;">
+    </div>
+
+    <script src="/src/js/index.js"></script>
+</body>
+</html>
